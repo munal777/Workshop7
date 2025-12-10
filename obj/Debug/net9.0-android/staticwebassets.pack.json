@@ -21,6 +21,10 @@
       "PackagePath": "staticwebassets\\images\\iic.png"
     },
     {
+      "Id": "C:\\Users\\munal\\OneDrive\\Desktop\\projects\\dotnet-project\\MauiApp1\\wwwroot\\images\\munal.jpg",
+      "PackagePath": "staticwebassets\\images\\munal.jpg"
+    },
+    {
       "Id": "C:\\Users\\munal\\OneDrive\\Desktop\\projects\\dotnet-project\\MauiApp1\\wwwroot\\index.html",
       "PackagePath": "staticwebassets\\index.html"
     },
