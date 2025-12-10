@@ -584,3 +584,5 @@ C:\Users\munal\OneDrive\Desktop\projects\dotnet-project\MauiApp1\obj\Debug\net9.
 C:\Users\munal\OneDrive\Desktop\projects\dotnet-project\MauiApp1\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\compressed\qcuihj8de4-zvkttklon1.gz
 C:\Users\munal\OneDrive\Desktop\projects\dotnet-project\MauiApp1\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\compressed\publish\oq58hdkxfw-zvkttklon1.br
 C:\Users\munal\OneDrive\Desktop\projects\dotnet-project\MauiApp1\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\compressed\publish\qcuihj8de4-zvkttklon1.br
+C:\Users\munal\OneDrive\Desktop\projects\dotnet-project\MauiApp1\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\wwwroot\images\munal.jpg
+C:\Users\munal\OneDrive\Desktop\projects\dotnet-project\MauiApp1\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\MauiApp1.sourcelink.json

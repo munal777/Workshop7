@@ -1,5 +1,22 @@
-﻿<h3>Profile</h3>
+﻿@page "/profile"
 
-@code {
-
+@{
+    var photoPath = "images/munal.jpg";
+    var studentName = "Munal Poude;";
+    var courseName = ".NET MAUI Hybrid Training";
+    var batchYear = "2025";
 }
+
+<div>
+    <h2>Student Profile</h2>
+
+    <div>
+        <img src="@photoPath" alt="Student Photo" width="200" height="200" />
+    </div>
+
+    <div>
+        <p><strong>Student Name:</strong> @studentName</p>
+        <p><strong>Course Name:</strong> @courseName</p>
+        <p><strong>Batch Year:</strong> @batchYear</p>
+    </div>
+</div>

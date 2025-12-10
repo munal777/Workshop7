@@ -2,8 +2,8 @@ wwwroot\css\app.css
 wwwroot\css\bootstrap\bootstrap.min.css
 wwwroot\css\bootstrap\bootstrap.min.css.map
 wwwroot\images\iic.png
-wwwroot\index.html
 wwwroot\images\munal.jpg
+wwwroot\index.html
 C:\Users\munal\OneDrive\Desktop\projects\dotnet-project\MauiApp1\wwwroot\index.html
 C:\Users\munal\OneDrive\Desktop\projects\dotnet-project\MauiApp1\wwwroot\css\bootstrap\bootstrap.min.css.map
 C:\Users\munal\OneDrive\Desktop\projects\dotnet-project\MauiApp1\wwwroot\css\app.css
